@@ -55,7 +55,7 @@ export default function Galeri() {
     },
     {
       id: 5,
-      src: "/content/Dok OSN.PNG",
+      src: "/content/20261115_131613.jpg",
       title: "Olimpiade Matematika",
       desc: "Fokus mendalam para peserta saat memecahkan tantangan nalar sains.",
     },
