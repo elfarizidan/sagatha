@@ -61,7 +61,7 @@ export default function Galeri() {
     },
     {
       id: 6,
-      src: "/content/Dok MHQ.PNG",
+      src: "/content/Dok MHQ Putri.png",
       title: "Musabaqah Hifzhil Qur'an",
       desc: "Lantunan ayat suci Al-Qur'an nan merdu merengkuh kedamaian di panggung MHQ.",
     },
