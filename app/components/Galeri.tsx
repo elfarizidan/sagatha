@@ -79,7 +79,7 @@ export default function Galeri() {
     },
      {
       id: 9,
-      src: "/content/Dok Speech.PNG",
+      src: "/content/DSCF5161.JPG",
       title: "Puisi",
       desc: "Penghayatan Peserta dalam membacakan puisi, Membuat suasana yang menarik.",
     },
