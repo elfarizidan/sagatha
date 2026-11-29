@@ -48,7 +48,7 @@ export default function Footer() {
                 height={36}
                 className="h-9 w-9 object-contain"
               />
-              <span className="text-xl font-black tracking-wider text-white">SAGATHA IV</span>
+              <span className="text-xl font-black tracking-wider text-white">SAGATHA V</span>
             </div>
 
             <p className="mt-4 text-xs sm:text-sm text-white leading-relaxed">
