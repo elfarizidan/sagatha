@@ -13,7 +13,7 @@ import {
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 
-export const GOOGLE_DRIVE_GALLERY_LINK = "https://drive.google.com/drive/folders/1Yp1W0F0y1ZKterjeij19N9P8eHmyX51e?usp=drive_link";
+export const GOOGLE_DRIVE_GALLERY_LINK = "https://drive.google.com/drive/folders/1ohHbKBVbkLqsS9ugvHXlsl3_cra5iuo7";
 
 interface GalleryItem {
   id: number;
@@ -37,7 +37,7 @@ export default function Galeri() {
     },
     {
       id: 2,
-      src: "/content/Dok Juara.jpg",
+      src: "/content/Dok Juara.png",
       title: "Penyerahan Penghargaan Kejuaraan",
       desc: "Kebanggaan pemenang saat menerima piala penghargaan.",
     },
@@ -161,7 +161,7 @@ export default function Galeri() {
 
           {/* Dedicated Google Drive Extra Card at the end of track */}
           <a
-            href="https://drive.google.com/drive/folders/1Yp1W0F0y1ZKterjeij19N9P8eHmyX51e?usp=drive_link"
+            href="https://drive.google.com/drive/folders/1ohHbKBVbkLqsS9ugvHXlsl3_cra5iuo7"
             target="_blank"
             rel="noopener noreferrer"
             className="relative w-[280px] sm:w-[360px] h-[360px] sm:h-[440px] rounded-3xl overflow-hidden bg-[#0D816A] hover:bg-[#1FB873] transition-colors duration-500 group cursor-pointer flex-shrink-0 flex flex-col justify-between p-8 text-white hover:text-[#091c1f]"
