@@ -43,7 +43,7 @@ export default function Galeri() {
     },
     {
       id: 3,
-      src: "/content/Dok Futsal.jpg",
+      src: "/content/Dok Futsal.JPG",
       title: "Futsal",
       desc: "Pertandingan sengit dan kerja sama tim luar biasa di babak final.",
     },
