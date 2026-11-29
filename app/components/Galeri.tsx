@@ -73,7 +73,7 @@ export default function Galeri() {
     },
     {
       id: 8,
-      src: "/content/Dok Speech.PNG",
+      src: "/content/DSCF4882.JPG",
       title: "Speech",
       desc: "Pidato bahasa Inggris peserta yang mengajak kebaikan dan kebenaran.",
     },
