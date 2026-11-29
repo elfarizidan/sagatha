@@ -31,7 +31,7 @@ export default function Galeri() {
   const galleryItems: GalleryItem[] = [
     {
       id: 1,
-      src: "/content/Dok Panitia.jpg",
+      src: "/content/Dok Panitia.png",
       title: "Semarak Panitia",
       desc: "Semangatnya panitia SAGATHA III dalam menyelenggarakan dan menyambut seluruh peserta.",
     },
