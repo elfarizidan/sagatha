@@ -83,6 +83,12 @@ export default function Galeri() {
       title: "Puisi",
       desc: "Penghayatan Peserta dalam membacakan puisi, Membuat suasana yang menarik.",
     },
+     {
+      id: 10,
+      src: "/content/DSCF5083.JPG",
+      title: "Mural",
+      desc: "Mengkreasikan keindahan alam, dengan ukiran menarik.",
+    },
   ];
 
   useEffect(() => {
