@@ -62,14 +62,14 @@ export default function Galeri() {
     {
       id: 6,
       src: "/content/Dok MHQ Putri.png",
-      title: "Musabaqah Hifzhil Qur'an",
-      desc: "Lantunan ayat suci Al-Qur'an nan merdu merengkuh kedamaian di panggung MHQ.",
+      title: "Musabaqah Hifzhil Qur'an (Putri)",
+      desc: "Lantunan ayat suci Al-Qur'an nan merdu merengkuh kedamaian di panggung MHQ Putri.",
     },
    {
       id: 7,
-      src: "/content/Dok Puisi.jpg",
-      title: "Puisi",
-      desc: "Penghayatan Peserta dalam membacakan puisi, Membuat suasana yang menarik.",
+      src: "/content/Dok MHQ Putra.png",
+      title: "Musabaqah Hifzhil Qur'an (Putra)",
+      desc: "Lantunan ayat suci Al-Qur'an nan merdu merengkuh kedamaian di ruangan MHQ Putra.",
     },
     {
       id: 8,
