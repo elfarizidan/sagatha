@@ -86,13 +86,13 @@ export default function Galeri() {
      {
       id: 10,
       src: "/content/DSCF5083.JPG",
-      title: "Mural",
+      title: "Mural Alam",
       desc: "Mengkreasikan keindahan alam, dengan ukiran menarik.",
     },
     {
       id: 11,
       src: "/content/DSCF4979.JPG",
-      title: "Debat",
+      title: "Debat Demokratif",
       desc: "Mencurahkan pikiran kritis dengan gagasan untuk kebaikan di masa depan.",
     },
   ];
