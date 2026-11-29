@@ -77,6 +77,12 @@ export default function Galeri() {
       title: "Speech",
       desc: "Pidato bahasa Inggris peserta yang mengajak kebaikan dan kebenaran.",
     },
+     {
+      id: 9,
+      src: "/content/Dok Speech.PNG",
+      title: "Puisi",
+      desc: "Penghayatan Peserta dalam membacakan puisi, Membuat suasana yang menarik.",
+    },
   ];
 
   useEffect(() => {
