@@ -103,7 +103,7 @@ export default function Navbar() {
                 priority
               />
               <Image
-                src="/content/Logo2.png"
+                src="/content/Logo Sagatha.png"
                 alt="Logo SAGATHA 2"
                 width={44}
                 height={44}
