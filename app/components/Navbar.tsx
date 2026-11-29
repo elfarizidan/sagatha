@@ -142,7 +142,7 @@ export default function Navbar() {
                 className="h-9 w-9 object-contain"
               />
               <Image
-                src="/content/Logo2.png"
+                src="/content/Logo Sagatha.png"
                 alt="Logo 2"
                 width={36}
                 height={36}
