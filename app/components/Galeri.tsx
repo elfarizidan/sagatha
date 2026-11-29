@@ -13,7 +13,7 @@ import {
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 
-export const GOOGLE_DRIVE_GALLERY_LINK = "https://drive.google.com/drive/folders/1UWCDAUUn56eLWGXhoMo-fLIsqSsgcSnW";
+export const GOOGLE_DRIVE_GALLERY_LINK = "https://drive.google.com/drive/folders/1Yp1W0F0y1ZKterjeij19N9P8eHmyX51e?usp=drive_link";
 
 interface GalleryItem {
   id: number;
