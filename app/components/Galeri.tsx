@@ -49,7 +49,7 @@ export default function Galeri() {
     },
     {
       id: 4,
-      src: "/content/Dok Bazzar.PNG",
+      src: "/content/Dok Bazzar.png",
       title: "Kemeriahan Bazzar Sagatha IV",
       desc: "Ramainya Bazzar tenant UMKM, mendukung semangat peserta dan tim.",
     },
